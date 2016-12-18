@@ -1,1 +1,0 @@
-This page will contain detailed information about features!
