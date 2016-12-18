@@ -7,16 +7,25 @@ None as of yet.
 > These releases are for every big milestone. They are relatively stable.
 
 ### RC3
-* Reworked design
-* Added lots of features to Editor
-* Lots of QOL additions
-* Removed Polymer and Firebase
+* Used preferred Searchview over old method
+* Removed license viewing due to bug
+* Removed color attribute for projects
+* Upgraded to build tools 25.0.1
+* Made multiple text fixes
+* Fixed a lot of FCs
+* Removed AppIntro and used our own implementation
+* Replaced all Toasts with Snackbars
+* Switched to new file handling system
+* Improved the way icons were handled
 
 ### RC2
-* Reworked design
-* Added Polymer
-* Added Git
-* Added Firebase Upload
+* Fixed many bugs and FCs
+* Added Git push and pull functions
+* Fixed bugs with Image viewing
+* Switched to Apache 2.0 licensing from MIT
+* Updated support libs to 25.0.1
+* Added HTML Visualizer
+* Made many enhancements to Editor
 
 ### RC1
 * Initial release
