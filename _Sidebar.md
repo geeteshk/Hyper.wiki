@@ -1,7 +1,7 @@
 * [Welcome](https://github.com/geeteshk/Hyper/wiki)
 * [Downloads](https://github.com/geeteshk/Hyper/wiki/Downloads)
 * [How to Use](https://github.com/geeteshk/Hyper/wiki/How-to-Use)
-..* [Git](https://github.com/geeteshk/Hyper/wiki/Git)
+⋅⋅* [Git](https://github.com/geeteshk/Hyper/wiki/Git)
 * [Release Notes](https://github.com/geeteshk/Hyper/wiki/Release-Notes)
 * [Screenshots](https://github.com/geeteshk/Hyper/wiki/Screenshots)
 * [FAQ](https://github.com/geeteshk/Hyper/wiki/FAQ)
